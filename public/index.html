@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventVibe | Host & Discover Premium Events</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <header id="global-header">
+        <div class="logo">
+            <a href="#home">
+                <h2>EventVibe</h2>
+            </a>
+        </div>
+        <nav id="main-nav">
+            <!-- Nav items will be injected here -->
+        </nav>
+    </header>
+
+    <main id="app">
+        <!-- Content will be injected here -->
+    </main>
+
+    <footer id="global-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h2
+                        style="color: white; margin-bottom: var(--space-md); font-weight: 800; letter-spacing: -0.02em;">
+                        EventVibe</h2>
+                    <p style="color: var(--text-muted); max-width: 300px; font-size: 0.9375rem; line-height: 1.6;">The
+                        world's leading event technology platform for professional organizers and attendees.</p>
+                    <div style="margin-top: var(--space-xl); display: flex; gap: var(--space-md); opacity: 0.8;">
+                        <img src="https://img.shields.io/badge/Payments-Secure-success?style=flat-square&logo=visa&logoColor=white&color=0F172A"
+                            alt="Visa">
+                        <img src="https://img.shields.io/badge/Auth-Protected-blue?style=flat-square&logo=secure-shell&logoColor=white&color=0F172A"
+                            alt="Secure">
+                    </div>
+                </div>
+                <div>
+                    <h4
+                        style="margin-bottom: var(--space-lg); color: white; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em;">
+                        Platform</h4>
+                    <ul
+                        style="display: flex; flex-direction: column; gap: var(--space-sm); list-style: none; padding: 0;">
+                        <li><a href="#events" class="text-muted"
+                                style="text-decoration: none; font-size: 0.9375rem;">Explore Events</a></li>
+                        <li><a href="#host" class="text-muted" style="text-decoration: none; font-size: 0.9375rem;">Host
+                                an Event</a></li>
+                        <li><a href="#dashboard" class="text-muted"
+                                style="text-decoration: none; font-size: 0.9375rem;">My Bookings</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4
+                        style="margin-bottom: var(--space-lg); color: white; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em;">
+                        Support</h4>
+                    <ul
+                        style="display: flex; flex-direction: column; gap: var(--space-sm); list-style: none; padding: 0;">
+                        <li><a href="#about" class="text-muted"
+                                style="text-decoration: none; font-size: 0.9375rem;">Developer Profile</a></li>
+                        <li><a href="#contact" class="text-muted"
+                                style="text-decoration: none; font-size: 0.9375rem;">Contact Support</a></li>
+                        <li><a href="#" class="text-muted" style="text-decoration: none; font-size: 0.9375rem;">Refund
+                                Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4
+                        style="margin-bottom: var(--space-lg); color: white; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em;">
+                        Connect</h4>
+                    <ul
+                        style="display: flex; flex-direction: column; gap: var(--space-sm); list-style: none; padding: 0;">
+                        <li><a href="https://www.linkedin.com/in/akshat-saraswat-033056285/" class="text-muted"
+                                style="text-decoration: none; font-size: 0.9375rem;">LinkedIn</a></li>
+                        <li><a href="https://github.com/akshat-spec" class="text-muted"
+                                style="text-decoration: none; font-size: 0.9375rem;">GitHub</a></li>
+                        <li><a href="#" class="text-muted"
+                                style="text-decoration: none; font-size: 0.9375rem;">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                style="margin-top: var(--space-3xl); padding: var(--space-xl); background: rgba(255,255,255,0.03); border-radius: var(--radius-md); text-align: center; border: 1px solid rgba(255,255,255,0.05);">
+                <p style="color: var(--text-muted); font-size: 0.8125rem; font-weight: 500;">
+                    🛡️ This platform is a demonstration project built for educational and portfolio purposes. All
+                    payments are simulated. Developed by <strong>Akshat Saraswat</strong>.
+                </p>
+            </div>
+
+            <div class="footer-bottom" style="margin-top: var(--space-2xl);">
+                <p style="font-size: 0.875rem;">&copy; 2026 EventVibe Inc. All rights reserved.</p>
+                <div style="display: flex; gap: var(--space-lg); font-size: 0.875rem;">
+                    <a href="#" style="color: var(--text-muted); text-decoration: none;">Privacy Policy</a>
+                    <a href="#" style="color: var(--text-muted); text-decoration: none;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Toast Notifications -->
+    <div id="toast-container"></div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
